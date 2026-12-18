@@ -27,18 +27,18 @@ pipeline {
     }
 
     stages {
-     stage('Sneha Job1') {
+     stage('Framework_ST') {
             steps {
                 script {
-                    build job: 'Job1'
+                    build job: 'Framework_ST'
                 }
             }
         }
         
-        stage('Job2') {
+        stage('Framework_RT') {
             steps {
                 script {
-                    build job: 'Job2',
+                    build job: 'Framework_RT',
                     parameters: [
 						string(
                                 name: 'BROWSER',
