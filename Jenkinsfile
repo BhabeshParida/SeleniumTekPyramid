@@ -12,14 +12,15 @@ pipeline {
         choices: [
             'Chrome',
             'Firefox',
-            'Safari'
+            'Safari',
+            'Edge'
         ],
         description: 'Select Browser'
     )
 
         choice(
             name: 'URL',
-            choices: ['https://www.saucedemo.com/','https://www.google.com'],
+            choices: ['https://www.saucedemo.com/','https://www.google.com','https://www.facebook.com/'],
             description: 'Enter application URL'
             
         )
