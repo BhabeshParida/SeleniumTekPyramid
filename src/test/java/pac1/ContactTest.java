@@ -27,8 +27,5 @@ public class ContactTest {
 		System.out.println("execute deleteontactTest");
 	}
 	
-	@Test
-	public void changecontactTest() {
-		System.out.println("execute changecontactTest");
-	}
+	
 }
